@@ -1,33 +1,45 @@
 @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import "tailwindcss";
 
-.font-inter {
-  font-family: 'Inter', sans-serif;
+@layer base {
+  .font-inter {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-alegreya {
+    font-family: 'Alegreya', serif;
+  }
+
+  /* Text Colors */
+  .text-black     { color: #000000; }
+  .text-dark      { color: #181E1E; }
+  .text-red       { color: #E63946; }
+  .text-red-light { color: #FF6864; }
+  .text-yellow    { color: #FFCA28; }
+  .text-white     { color: #FFFFFF; }
+
+  /* Background Colors */
+  .bg-black       { background-color: #000000; }
+  .bg-dark        { background-color: #181E1E; }
+  .bg-red         { background-color: #E63946; }
+  .bg-red-light   { background-color: #FF6864; }
+  .bg-yellow      { background-color: #FFCA28; }
+  .bg-white       { background-color: #FFFFFF; }
+
+  /* Border Colors */
+  .border-black     { border-color: #000000; }
+  .border-dark      { border-color: #181E1E; }
+  .border-red       { border-color: #E63946; }
+  .border-red-light { border-color: #FF6864; }
+  .border-yellow    { border-color: #FFCA28; }
+  .border-white     { border-color: #FFFFFF; }
+}
+@layer base {
+  .hover-red-light {
+  transition: color 200ms ease-in-out;
 }
 
-.font-alegreya {
-  font-family: 'Alegreya', serif;
+.hover-red-light:hover {
+  color: #FF6864;
 }
-/* Text Colors */
-.text-black     { color: #000000; }
-.text-dark      { color: #181E1E; }
-.text-red       { color: #E63946; }
-.text-red-light { color: #FF6864; }
-.text-yellow    { color: #FFCA28; }
-.text-white     { color: #FFFFFF; }
-
-/* Background Colors */
-.bg-black       { background-color: #000000; }
-.bg-dark        { background-color: #181E1E; }
-.bg-red         { background-color: #E63946; }
-.bg-red-light   { background-color: #FF6864; }
-.bg-yellow      { background-color: #FFCA28; }
-.bg-white       { background-color: #FFFFFF; }
-
-/* Border Colors */
-.border-black     { border-color: #000000; }
-.border-dark      { border-color: #181E1E; }
-.border-red       { border-color: #E63946; }
-.border-red-light { border-color: #FF6864; }
-.border-yellow    { border-color: #FFCA28; }
-.border-white     { border-color: #FFFFFF; }
+}
