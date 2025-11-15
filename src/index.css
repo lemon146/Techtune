@@ -35,11 +35,29 @@
   .border-white     { border-color: #FFFFFF; }
 }
 @layer base {
+  /* Text hover effect */
   .hover-red-light {
-  transition: color 200ms ease-in-out;
+    transition: color 200ms ease-in-out;
+  }
+
+  .hover-red-light:hover {
+    color: #FF6864;
+  }
+
+  /* Reusable heading */
+  .text-heading {
+    font-size: 3rem;
+    font-weight: 800;
+  }
+
+  /* Button hover effect */
+  .hover-btn {
+    cursor: pointer;
+    transition: background-color 200ms ease-in-out;
+  }
+
+  .hover-btn:hover {
+    background-color: #FF6864;
+  }
 }
 
-.hover-red-light:hover {
-  color: #FF6864;
-}
-}

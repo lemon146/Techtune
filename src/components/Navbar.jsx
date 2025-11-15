@@ -7,7 +7,7 @@ const Navbar = () => {
 
   return (
     <div className="fixed inset-x-0 top-3  z-50">
-      <div className="flex items-center justify-between max-w-7xl px-10 py-5 mx-10 backdrop-blur-lg z-50 bg-black text-white ">
+      <div className="flex items-center justify-between max-w-7xl px-10 py-5 mx-10 backdrop-blur-xl z-50 bg-black/50 text-white ">
         <div className="logo">
           <a href="#">
             <h2 className="text-2xl font-bold">
@@ -27,7 +27,7 @@ const Navbar = () => {
         </ul>
         <div className="md:hidden sm:flex flex-col justify-end">
           <button
-            className="cursor-pointer z-50 relative"
+            className="cursor-pointer z-50 relative transform transition-all duration-300 ease-out"
             onClick={() => setMobileMenue(!mobileMenue)}
           >
             {mobileMenue ? (
