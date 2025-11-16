@@ -34,7 +34,7 @@
   .border-yellow    { border-color: #FFCA28; }
   .border-white     { border-color: #FFFFFF; }
 }
-@layer base {
+@layer utilities {
   /* Text hover effect */
   .hover-red-light {
     transition: color 200ms ease-in-out;
@@ -46,8 +46,12 @@
 
   /* Reusable heading */
   .text-heading {
-    font-size: 3rem;
-    font-weight: 800;
+    @apply font-extrabold 
+           text-3xl      /* mobile */
+           sm:text-4xl   /* small screens */
+           md:text-5xl   /* tablets */
+           lg:text-6xl   /* laptop */
+           xl:text-7xl;  /* big screens */
   }
 
   /* Button hover effect */
