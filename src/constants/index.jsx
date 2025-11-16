@@ -9,6 +9,10 @@ import img4 from "../assets/topic_4.png";
 import img5 from "../assets/topic_5.png";
 import img6 from "../assets/topic_6.png";
 
+import timg1 from "../assets/tesstimonials/img1.png";
+import timg2 from "../assets/tesstimonials/img2.png";
+import timg3 from "../assets/tesstimonials/img3.png";
+
 export const blogItems = [
   {
     img: blogimg1,
@@ -25,6 +29,24 @@ export const blogItems = [
     text: "V0X",
 
     label: "5 Tricks to Improve Your Mix Fast",
+  },
+];
+export const TestimonialsItems = [
+  {
+    img: timg1,
+    name: "Peter Adams",
+    label: "This is a great Course i get to learn a lot ",
+  },
+  {
+    img: timg2,
+    name: "Robert Fox",
+    label:
+      "I got to learn a lot about Music Production with this course. Thanks :) ",
+  },
+  {
+    img: timg3,
+    name: "Emily Smith",
+    label: "Awesome Great Job",
   },
 ];
 
